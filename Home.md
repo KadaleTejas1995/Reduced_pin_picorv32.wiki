@@ -1,6 +1,6 @@
 Welcome to the Reduced_pin_picorv32 wiki!
 
-This repository is been constantly been developed and monitored
+This repository is been constantly been developed and monitored.
 The goal of this project is to develop and secure RISCV ISA based processor and determine the obfuscation overhead cost for a RISCV processor. 
 
 The project shares RTL form https://github.com/cliffordwolf/picorv32 repository . A modified version of the processor core is been implemented in this project. The project synthesizes a RISCV processor in ASIC technology and another processor which is an obfuscation of RISCV core with LUT mapping based technique. 
